@@ -26,8 +26,8 @@
   "homepage": "https://github.com/adobe/aem-boilerplate#readme",
   "devDependencies": {
     "@babel/eslint-parser": "7.28.6",
-    "eslint": "8.57.1",
-    "eslint-config-airbnb-base": "15.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-airbnb-base": "^13.2.0",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-json": "3.1.0",
     "eslint-plugin-xwalk": "github:adobe-rnd/eslint-plugin-xwalk",
@@ -36,5 +36,8 @@
     "npm-run-all": "4.1.5",
     "stylelint": "17.12.0",
     "stylelint-config-standard": "40.0.0"
+  },
+  "dependencies": {
+    "@adobe/aem-cli": "^16.22.36"
   }
 }
