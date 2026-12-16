@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://main--dec-aem-ue--kishorekumar217.aem.live/sitemap.xml
