@@ -51,7 +51,7 @@ export default function decorate(block) {
   if (cta) {
     ctaParagraph.classList.add('button-wrapper');
     cta.classList.add('button');
-    
+
   block.querySelectorAll('p').forEach((p) => {
     const innerHTML = p.innerHTML?.trim();
 
@@ -63,4 +63,5 @@ export default function decorate(block) {
 
   // Add event listeners to the block
   addEventListeners(block);
+}
 }
