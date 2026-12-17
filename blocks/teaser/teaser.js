@@ -52,16 +52,16 @@ export default function decorate(block) {
     ctaParagraph.classList.add('button-wrapper');
     cta.classList.add('button');
 
-  block.querySelectorAll('p').forEach((p) => {
-    const innerHTML = p.innerHTML?.trim();
+    block.querySelectorAll('p').forEach((p) => {
+      const innerHTML = p.innerHTML?.trim();
 
-    if (innerHTML?.startsWith('Terms and conditions:')) {
+      if (innerHTML?.startsWith('Terms and conditions:')) {
       /* If a paragraph starts with '*', add a special CSS class. */
-      p.classList.add('terms-and-conditions');
-    }
-  });
+        p.classList.add('terms-and-conditions');
+      }
+    });
 
-  // Add event listeners to the block
-  addEventListeners(block);
-}
+    // Add event listeners to the block
+    addEventListeners(block);
+  }
 }
